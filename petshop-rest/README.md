@@ -1,6 +1,6 @@
 # Pet Shop: Web Service REST (Trabalho D)
 
-Servidor REST de um Pet Shop, com o mesmo modelo de **Pets** e **Tutores** do Trabalho B.
+Servidor REST de um Pet Shop.
 
 **Tecnologias:** Java 21 · Spring Boot 3.5 · JPA/Hibernate · Spring Security + JWT · MariaDB
 
